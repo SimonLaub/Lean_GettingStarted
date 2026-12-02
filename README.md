@@ -10,6 +10,7 @@ https://live.lean-lang.org<br>
 (Here) Suggested:<br>
 Start with <a href="CannotProve.lean">CannotProve.lean</a> (<a href="CannotProveExplained.lean">CannotProveExplained.lean</a>) <br>then <a href="CanProve.lean">CanProve.lean</a> and finally <a href="Syllogism.lean">Syllogism.lean</a><br>
 And ask a chatbot what is going on...<br>
+<br>
 Then see it for actual Python code: <a href="PythonCodeCheck.lean">PythonCodeCheck.lean</a><br>
 <br>
 <h2>Idea.</h2>
