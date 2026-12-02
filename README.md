@@ -4,7 +4,7 @@
 Run with: <a href="https://live.lean-lang.org/" target="_blank">Lean Web</a>.<br>
 <br>
 About Lean.
-Try on:<br>
+Lean online:<br>
 https://live.lean-lang.org<br>
 <br>
 Suggested:<br>
