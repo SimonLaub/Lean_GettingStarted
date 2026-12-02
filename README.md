@@ -8,7 +8,7 @@ See Lean online:<br>
 https://live.lean-lang.org<br>
 <br>
 (Here) Suggested:<br>
-Start with CannotProve.lean, then CanProve.lean and finally Syllogism.lean<br>
+Start with <a href="CannotProve.lean">CannotProve.lean</a>, then CanProve.lean and finally Syllogism.lean<br>
 And ask a chatbot what is going on...<br>
 Then see it for actual Python code: PythonCodeCheck.lean<br>
 <br>
