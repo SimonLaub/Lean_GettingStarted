@@ -12,7 +12,7 @@ Start with CannotProve.lean, then CanProve.lean and finally Syllogism.lean<br>
 And ask a chatbot what is going on...<br>
 Then see it for actual Python code: PythonCodeCheck.lean<br>
 <br>
-<<h2>Idea.</h2>
+<h2>Idea.</h2>
 When AI uses Lean, three smart things happen:
 <ol>
 <li>No more "hallucinations" in math:<br>
