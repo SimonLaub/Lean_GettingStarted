@@ -22,6 +22,7 @@ Just as a chess engine can play millions of games against itself, an AI can try 
 <li>Safe software without bugs:<br>
 In critical systems (such as airplanes, medical devices, or banking transfers), AI can help write software code while simultaneously proving in Lean that the code can never crash or miscalculate.</li>
 </ol>
+<br>
 Idea: AI is the creative brain that comes up with ideas, while Lean is the strict teacher that only gives a green light when everything is proven down to the smallests details. 
 
 
