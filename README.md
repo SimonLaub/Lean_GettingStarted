@@ -7,7 +7,7 @@ About Lean:
 See Lean online:<br>
 https://live.lean-lang.org<br>
 <br>
-Suggested:<br>
+(Here) Suggested:<br>
 Start with CannotProve.lean, then CanProve.lean and finally Syllogism.lean<br>
 And ask a chatbot what is going on...<br>
 Then see it for actual Python code: PythonCodeCheck.lean<br>
